@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Form</title>
+    <link rel="stylesheet" href="style..css">
+</head>
+<body>
+    <header>
+        <h1>Payment Form</h1>
+        <h2>Contact Information </h2>
+        <p>Required field Are Followed By *</p>
+        <P> 
+            NAME : * <input type="text" required>
+        </P>
+        <fieldset>
+            <legend>Gender *</legend>
+        <p>
+          Male : * <input type="radio" name="gender" id="gender" required>
+          Female :* <input type="radio" name="gender" id="gender" required>
+          other :* <input type="radio" name="gender" id="gender" required>
+        </p>
+        </fieldset>
+        <p>
+            Address : <textarea name="address" id="address"></textarea>
+        </p>
+        <p>
+            Email : <input type="email" name="email" id="email" required>
+        </p>
+        <p>
+            Pincode : <input type="number" name="pincode" id="pincode">
+        </p>
+        <h1>Payment Form</h1>
+        <p>
+            Card Type :*
+            <select name="card type" id="card type" required>
+                <option value="">--select a card type--</option>
+                 <option value="Mastercard">Mastercard</option>
+                  <option value="Rupay">Rupay</option>
+                   <option value="Visa">Visa</option>
+            </select>
+        </p>
+        <p>
+            Card Number : <input type="number" name="card number" id="card number">
+        </p>
+        <P>
+            Expiration Date : <input type="date" name="exp-date" id="exp-date">
+        </P>
+        <p>
+            CVV : * <input type="password" name="cvv" id="cvv">
+        </p>
+        <input type="submit" value="Pay Now">
+    </header>
+    
+</body>
+</html>
